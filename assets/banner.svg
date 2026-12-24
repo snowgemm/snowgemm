@@ -1,1 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="snowgemm banner">
+  <defs>
+    
+    <clipPath id="banner-clip">
+      <rect x="0" y="0" width="1200" height="300" rx="24" />
+    </clipPath>
 
+    
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+
+    
+    <filter id="orb-blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="62" />
+    </filter>
+
+    <radialGradient id="orb-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orb-indigo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orb-frost" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#E0F2FE" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="glass-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14" />
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#BAE6FD" stop-opacity="0.09" />
+    </linearGradient>
+
+    <linearGradient id="glass-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.6" />
+      <stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.14" />
+      <stop offset="70%" stop-color="#7DD3FC" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#E0F2FE" stop-opacity="0.45" />
+    </linearGradient>
+
+    <linearGradient id="top-sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="30%" stop-color="#FFFFFF" stop-opacity="0.45" />
+      <stop offset="70%" stop-color="#BAE6FD" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <linearGradient id="pill-fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.05" />
+    </linearGradient>
+
+    <linearGradient id="gem-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.65" />
+    </linearGradient>
+
+    <linearGradient id="text-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#DBEAFE" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#banner-clip)">
+    
+    <rect x="0" y="0" width="1200" height="300" fill="url(#bg-grad)" />
+
+    
+    <circle cx="220" cy="70" r="230" fill="url(#orb-cyan)" filter="url(#orb-blur)" />
+    <circle cx="980" cy="235" r="250" fill="url(#orb-indigo)" filter="url(#orb-blur)" />
+    <circle cx="620" cy="15" r="190" fill="url(#orb-frost)" filter="url(#orb-blur)" />
+
+    
+    <path d="M-40,220 C240,120 460,290 760,175 C940,105 1090,150 1240,85 L1240,320 L-40,320 Z" fill="#38BDF8" fill-opacity="0.045" />
+
+    
+    <rect x="56" y="42" width="1088" height="216" rx="22" fill="url(#glass-fill)" stroke="url(#glass-rim)" stroke-width="1.4" />
+
+    
+    <line x1="120" y1="43" x2="1080" y2="43" stroke="url(#top-sheen)" stroke-width="1.2" />
+
+    
+    <g transform="translate(600, 76)">
+      <polygon points="0,-13 13,0 0,13 -13,0" fill="url(#gem-fill)" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1" />
+      <polyline points="-13,0 0,-4 13,0" fill="none" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="0.9" />
+      <line x1="0" y1="-13" x2="0" y2="13" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="0.8" />
+    </g>
+
+    
+    <text x="600" y="136" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &#39;SF Pro Display&#39;, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-0.8" fill="url(#text-grad)">
+      snowgemm
+    </text>
+
+    <text x="600" y="172" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &#39;SF Pro Text&#39;, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" letter-spacing="0.4" fill="#CBD5E1">
+      Cross-Platform Developer  ·  Rust &amp; Android  ·  Minecraft Tooling  ·  UI/UX
+    </text>
+
+    
+    <g font-family="-apple-system, BlinkMacSystemFont, &#39;SF Pro Text&#39;, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="12.5" font-weight="500" fill="#E2E8F0" text-anchor="middle">
+      <rect x="351" y="200" width="76" height="28" rx="14" fill="url(#pill-fill)" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1" />
+      <text x="389" y="218.5">Rust</text>
+
+      <rect x="439" y="200" width="152" height="28" rx="14" fill="url(#pill-fill)" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1" />
+      <text x="515" y="218.5">Kotlin &amp; Compose</text>
+
+      <rect x="603" y="200" width="88" height="28" rx="14" fill="url(#pill-fill)" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1" />
+      <text x="647" y="218.5">Tauri 2</text>
+
+      <rect x="703" y="200" width="146" height="28" rx="14" fill="url(#pill-fill)" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1" />
+      <text x="776" y="218.5">Minecraft Tooling</text>
+    </g>
+  </g>
+
+  
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="23.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1" />
+</svg>
